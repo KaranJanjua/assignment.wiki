@@ -9,7 +9,7 @@ Run the application by double clicking on it.......
 
 once the application is open the welcome message will be displayed on the screen as follows..
 
-                                       WOOLWORTHS
+                                   WOOLWORTHS
 	                        Welcome to the Woolworths
 	                          The fresh food people
 
