@@ -7,3 +7,5 @@
 4.total was printed after every purchase for the getting better idea of the cost with more than one quantity.
 
 5.warning with insufficient funds will appear on the screen if the money provided is less than the cost of the item
+
+6.termination of the transaction is placed if the user have insufficient funds
